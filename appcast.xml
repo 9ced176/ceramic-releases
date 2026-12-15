@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Ceramic</title><link>https://github.com/jdavies69/ceramic-releases</link><description>Ceramic for macOS</description></channel></rss><!-- sparkle-signatures:
+edSignature: +sk4bqZjh6qwYud+EaLzboOFg7MVDbCsRnAJB/+1M4fvvooyioLajxwEXQ/Q+goCIFMqwGeNZG9DKrSejE8RBw==
+length: 527
+-->
