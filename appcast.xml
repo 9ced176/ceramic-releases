@@ -6,6 +6,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/jdavies69/ceramic-releases</link>
     <description>Ceramic for macOS</description>
     <item>
+      <title>Ceramic 1.2.0</title>
+      <pubDate>Tue, 15 Dec 2026 23:48:17 GMT</pubDate>
+      <sparkle:version>115</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Download Ceramic-1.2.0.zip under Assets for Apple silicon Macs running macOS 14 or later. Existing users can choose Software Updates → Check for Updates in the Ceramic menu. The .delta file is for the updater.
+
+What’s new in build 115
+
+• Live captions resize as you speak. A translucent card below the orb shows short replies and NBA scores.
+• Double-tap Control + Option to start hands-free. Ceramic uses local speech recognition to choose dictation or commands. If it asks, say “dictation” or “command” to use your original words.
+• Say “scratch that” to undo the last sentence while dictating. Say “finish dictation” to insert it and keep giving commands, or “stop listening” to finish the session.
+• Ask about a game, open the result in Safari, control Apple Music or compose and edit an unsent Apple Mail draft by voice. Try Settings → Commands for examples. Scores use ESPN, playback needs a playable queue, and Mail must be set up.
+• Ask about the active display or a site in Dia. Screen questions can use local text recognition. Optional ChatGPT vision asks before sharing each image. “Lock my screen” locks the Mac and ends the session in Background mode with Whole Screen selected.
+
+First launch
+
+Unzip the download, move Ceramic.app to Applications and open it. This build is locally signed and hasn’t been notarized by Apple. If macOS blocks it, use System Settings → Privacy &amp; Security → Open Anyway only if you trust the download.
+
+Allow Microphone and Accessibility for voice input and Mac control. Speech recognition is included and works offline. Screen Recording is optional for visual assistance. The optional Dexter model requires macOS 27 or later. Mail and Contacts may ask for permission when you request a new draft.
+</description>
+      <enclosure url="https://github.com/jdavies69/ceramic-releases/releases/download/v1.2.0/Ceramic-1.2.0.zip" length="827696102" type="application/octet-stream" sparkle:edSignature="16Lkry+sQmF+AsA9lOaOFC8g8vjUdHTVXHo0E3NIuKK2RVVGH4sWZcSyfB4garJFjXsvcfFhKwYUNztC0YO9BA=="></enclosure>
+      <sparkle:deltas>
+        <enclosure url="https://github.com/jdavies69/ceramic-releases/releases/download/v1.2.0/Ceramic-112-115.delta" length="564381273" type="application/octet-stream" sparkle:edSignature="G19Gs24DelenKUpwF7uUzJTzjtDLo6NV6CbmZrrLCWILfB5qNuH10Jsj5aWMjWJgprY9DalPOH7T1ipp/zlcDQ==" sparkle:deltaFrom="112"></enclosure>
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Ceramic 1.1.1</title>
       <pubDate>Tue, 15 Dec 2026 22:30:45 GMT</pubDate>
       <sparkle:version>112</sparkle:version>
@@ -43,6 +70,6 @@ Choose the Ceramic ZIP under Assets. The GitHub-generated source archives contai
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7Bi7+pJqPtU00wX8rUmi+SDMR6K2wtkfUfEcXQIT01UyD7m5lE3n27BO/qzjhvlQioGbn6EAY12jMijfqGSaBg==
-length: 3886
+edSignature: dK4bIsHqyIscNyP3tFHp51gXh6eNyEREefjuHKSYSdN4J0aXJlbVCpBgpvGpO20AkpDFfMRrKQ06Oy2oDPLfDA==
+length: 6689
 -->
