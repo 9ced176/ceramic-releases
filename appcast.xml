@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Ceramic</title><link>https://github.com/jdavies69/ceramic-releases</link><description>Ceramic for macOS</description></channel></rss><!-- sparkle-signatures:
-edSignature: +sk4bqZjh6qwYud+EaLzboOFg7MVDbCsRnAJB/+1M4fvvooyioLajxwEXQ/Q+goCIFMqwGeNZG9DKrSejE8RBw==
-length: 527
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Ceramic</title>
+    <link>https://github.com/jdavies69/ceramic-releases</link>
+    <description>Ceramic for macOS</description>
+    <item>
+      <title>Ceramic 1.1.0</title>
+      <pubDate>Tue, 15 Dec 2026 22:21:17 GMT</pubDate>
+      <sparkle:version>111</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Ceramic 1.1.0 for Apple silicon Macs running macOS 14 or later
+
+This first public build adds signed updates through Sparkle, optional beta releases and separate downloads for local speech and vision.
+
+1. Download Ceramic-1.1.0.zip below and unzip it. Move Ceramic.app to Applications and open it.
+2. This build is locally signed and has no Apple notarization. macOS may block the first launch. Only if you trust this download, use System Settings → Privacy &amp; Security → Open Anyway after trying to open it. Managed Macs may prevent this.
+3. Open the Ceramic menu bar icon → Settings → Models. Download speech for dictation. Vision is optional. Allow microphone and Accessibility access for dictation into other apps.
+4. Try the practice field. For future releases, use the Ceramic menu → Software Updates. Stable and daily checks are enabled by default.
+
+Choose the Ceramic ZIP under Assets. The GitHub-generated source archives contain only the distribution repository.
+</description>
+      <enclosure url="https://github.com/jdavies69/ceramic-releases/releases/download/v1.1.0/Ceramic-1.1.0.zip" length="271624795" type="application/octet-stream" sparkle:edSignature="X+81nFMtMXV4lxDkzMRniLPnQcxEft0Nx16uUmUbF9HmTFLvMSGQGThChJ0xsW4soelw05BaL/tH9g22QqqLAw=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: p90IH+Rzq4cb88NVZjSfOr7b7im7dUaVWoNDxgtfv2uAZkUoAeu7/yEmV+Z1ptdTvtQHuu41tE/+BmsbTpUGDQ==
+length: 2182
 -->
