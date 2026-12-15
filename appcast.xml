@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/jdavies69/ceramic-releases</link>
     <description>Ceramic for macOS</description>
     <item>
+      <title>Ceramic 1.1.1</title>
+      <pubDate>Tue, 15 Dec 2026 22:30:45 GMT</pubDate>
+      <sparkle:version>112</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Ceramic 1.1.1 brings Liquid Glass to the captions and replies below the orb on macOS 26 and later. Short captions let the desktop show through. Longer replies use more blur to keep the text readable. Earlier versions of macOS use a translucent material, and Reduce Transparency keeps the panel solid.
+
+Already using Ceramic? Choose Software Updates → Check for Updates in the menu bar.
+
+For a first install on an Apple silicon Mac with macOS 14 or later, download Ceramic-1.1.1.zip, unzip it and move Ceramic.app to Applications. The .delta file is for the automatic updater. This build is locally signed and has no Apple notarization. See the repository README for first-launch instructions.
+</description>
+      <enclosure url="https://github.com/jdavies69/ceramic-releases/releases/download/v1.1.1/Ceramic-1.1.1.zip" length="271627938" type="application/octet-stream" sparkle:edSignature="jtMHt4hWJfb364Qa7W6X5V7MAk1dFTLgQO54mhjS/v+wC3XmdWvnGWpaa1TWBYuJBvubWffzZMCmycNplH0dDA=="></enclosure>
+      <sparkle:deltas>
+        <enclosure url="https://github.com/jdavies69/ceramic-releases/releases/download/v1.1.1/Ceramic-111-112.delta" length="354037" type="application/octet-stream" sparkle:edSignature="I1Fb/vRZDFMhi6kP0PIdQSwY2XXTX2aUPJPsI9yAbK90v2m6aJZv8WydEWfmpHp9VZesv1J/kSPZYDrPzU14Cw==" sparkle:deltaFrom="111"></enclosure>
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Ceramic 1.1.0</title>
       <pubDate>Tue, 15 Dec 2026 22:21:17 GMT</pubDate>
       <sparkle:version>111</sparkle:version>
@@ -26,6 +43,6 @@ Choose the Ceramic ZIP under Assets. The GitHub-generated source archives contai
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: p90IH+Rzq4cb88NVZjSfOr7b7im7dUaVWoNDxgtfv2uAZkUoAeu7/yEmV+Z1ptdTvtQHuu41tE/+BmsbTpUGDQ==
-length: 2182
+edSignature: 7Bi7+pJqPtU00wX8rUmi+SDMR6K2wtkfUfEcXQIT01UyD7m5lE3n27BO/qzjhvlQioGbn6EAY12jMijfqGSaBg==
+length: 3886
 -->
