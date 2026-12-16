@@ -11,7 +11,8 @@
 
 <p align="center">
   Apple silicon · macOS 14 or later · Latest stable release<br>
-  Choose the <strong>Ceramic ZIP</strong> file under <strong>Assets</strong>.
+  Choose the <strong>Ceramic ZIP</strong> file under <strong>Assets</strong>.<br>
+  <a href="https://github.com/jdavies69/ceramic">View source on GitHub</a> · <a href="https://github.com/jdavies69/ceramic/blob/main/LICENSE">MIT license</a> · <a href="https://github.com/jdavies69/ceramic/blob/main/Guide.md">User guide</a>
 </p>
 
 ## Ask an AI assistant to install Ceramic
@@ -52,10 +53,10 @@ Double-tap **Control + Option** for hands-free dictation or commands. Say **“S
 
 ## Privacy and updates
 
-Dictation runs on your Mac. Direct commands work without an AI account. Optional planning can send command text and recent context to ChatGPT. Cloud vision is off by default. If you enable it, Ceramic asks before sharing a screenshot with ChatGPT. Check what’s visible first. A screenshot can include the entire active display.
+Dictation runs on your Mac. Direct commands work without an AI account. Planning can send command text and recent context to ChatGPT if you’re signed in through Codex. You can turn it off in **Settings → Connections**. Cloud vision is off by default. If you enable it, Ceramic asks before sharing a screenshot with ChatGPT. Check what’s visible first. A screenshot can include the entire active display.
 
-Visual assistance uses **Screen Recording** permission. The optional Dexter vision model requires macOS 27 or later.
+Captions, commands and review cards can appear in screen shares. Visual assistance uses **Screen Recording** permission. The optional Dexter vision model requires macOS 27 or later.
 
 Ceramic checks for updates daily by default. To check now, choose **Ceramic → Software Updates → Check for Updates** in the menu bar.
 
-This repository hosts [downloads and release notes](https://github.com/jdavies69/ceramic-releases/releases) and the signed update feed. The app’s source code is not included.
+This repository hosts [downloads and release notes](https://github.com/jdavies69/ceramic-releases/releases) and the signed update feed. For the app source, tests and build instructions, visit [jdavies69/ceramic](https://github.com/jdavies69/ceramic). Choose the [source tag](https://github.com/jdavies69/ceramic/tags) matching your release. GitHub’s automatic source archives on this downloads page contain only this distribution repository.
