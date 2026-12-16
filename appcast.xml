@@ -6,6 +6,34 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/jdavies69/ceramic-releases</link>
     <description>Ceramic for macOS</description>
     <item>
+      <title>Ceramic 1.2.1</title>
+      <pubDate>Wed, 16 Dec 2026 02:48:43 GMT</pubDate>
+      <sparkle:version>119</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Ceramic 1.2.1 (build 119) is open source under the MIT license.
+https://github.com/jdavies69/ceramic/tree/v1.2.1
+
+Download Ceramic-1.2.1.zip under Assets for Apple silicon Macs running macOS 14 or later. Existing users can choose Software Updates → Check for Updates in the Ceramic menu. The .delta file is for the updater.
+
+What’s new
+
+• Try “Switch back to Safari” or “Open Safari in full screen.” Ceramic can check unclear short commands again on your Mac.
+• Ask to quit an app, even in the background. Ceramic asks for confirmation and leaves save prompts for you.
+• After a held command, Ceramic can listen for a requested answer or confirmation for up to 45 seconds. Turn this off in Settings → Assistant. Held dictation still stops on release.
+• During hands-free dictation, say “Switch back to command mode” to finish writing and keep talking. If the field changes, say “Copy that text” while the recovery card is visible.
+• The blue orb, captions and review cards can appear in screen shares. Check what is visible before you share.
+
+Getting started
+
+Move Ceramic.app to Applications. The app is locally signed and has not been notarized by Apple. Grant Microphone and Accessibility for dictation and Mac control. Speech runs locally. Optional ChatGPT planning can send command text and context to ChatGPT. Review Settings → Connections before use. Press Escape twice to stop.
+</description>
+      <enclosure url="https://github.com/jdavies69/ceramic-releases/releases/download/v1.2.1/Ceramic-1.2.1.zip" length="827765867" type="application/octet-stream" sparkle:edSignature="vgjwFc3rqflOoUz25GqZOwy48azb7ZIj768N4+AdlYm3BvNHxzkwq55K8AD4zrljNvojmKVsyiEITL0QyDKkBQ=="></enclosure>
+      <sparkle:deltas>
+        <enclosure url="https://github.com/jdavies69/ceramic-releases/releases/download/v1.2.1/Ceramic-115-119.delta" length="649952" type="application/octet-stream" sparkle:edSignature="IFxpWKBnR8Dnjbfuh+9JTSOahIWH6Cdmm9s7lmi1VMPHazA5fC4Rj5aN4z2vx5WqqfMU2ktXEcxt3RlIqdOBDg==" sparkle:deltaFrom="115"></enclosure>
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Ceramic 1.2.0</title>
       <pubDate>Tue, 15 Dec 2026 23:48:17 GMT</pubDate>
       <sparkle:version>115</sparkle:version>
@@ -70,6 +98,6 @@ Choose the Ceramic ZIP under Assets. The GitHub-generated source archives contai
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dK4bIsHqyIscNyP3tFHp51gXh6eNyEREefjuHKSYSdN4J0aXJlbVCpBgpvGpO20AkpDFfMRrKQ06Oy2oDPLfDA==
-length: 6689
+edSignature: mpPk164zj79bQNPCqtHNWH1EGZ/kMlKv1bD9SBmGAthkPE7YRm80CbwRt4sHaAprRwlV4IebWMtzJlPiaWhWCg==
+length: 9118
 -->
